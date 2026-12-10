@@ -49,10 +49,8 @@ window.fkTsInit = function(){
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" defer></script>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 13'%3E%3Cpath fill='%23A78BFA' d='M7 12.6 1.6 7.2a3.8 3.8 0 0 1 0-5.4 3.7 3.7 0 0 1 5.3 0L7 1.9l.1-.1a3.7 3.7 0 0 1 5.3 0 3.8 3.8 0 0 1 0 5.4L7 12.6Z'/%3E%3C/svg%3E">
 <script type="application/ld+json">[
- { "@context": "https://schema.org", "@type": "Event", "name": "Karmelo Teach-In", "startDate": "2026-08-02", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/MixedEventAttendanceMode", "url": "https://freekarmelo.net/events", "description": "Shared facts, campaign language, and the Black August frame.", "organizer": { "@type": "Organization", "name": "Free Karmelo Campaign", "url": "https://freekarmelo.net" }, "location": { "@type": "VirtualLocation", "url": "https://freekarmelo.net/events" } },
- { "@context": "https://schema.org", "@type": "Event", "name": "Motion to Recuse — State v. Karmelo Sincere Anthony", "startDate": "2026-08-19T09:00:00-05:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "url": "https://freekarmelo.net/events", "description": "Motion to Recuse hearing. Judge Sid Harle presiding. Collin County, TX. 9:00 AM.", "organizer": { "@type": "Organization", "name": "Free Karmelo Campaign", "url": "https://freekarmelo.net" }, "location": { "@type": "Place", "name": "Collin County Courthouse", "address": "McKinney, TX" } },
- { "@context": "https://schema.org", "@type": "Event", "name": "Motion for New Trial — State v. Karmelo Sincere Anthony", "startDate": "2026-08-20T09:00:00-05:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "url": "https://freekarmelo.net/events", "description": "Motion for New Trial hearing. Judge and courtroom to be assigned. Collin County, TX. 9:00 AM.", "organizer": { "@type": "Organization", "name": "Free Karmelo Campaign", "url": "https://freekarmelo.net" }, "location": { "@type": "Place", "name": "Collin County Courthouse", "address": "McKinney, TX" } },
- { "@context": "https://schema.org", "@type": "Event", "name": "Worldwide Solidarity Rallies — Free Karmelo | Free Them All", "startDate": "2026-08-29T15:00:00-04:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "url": "https://freekarmelo.net/events", "description": "Synchronized worldwide rallies: 3PM ET / 2 CT / 1 MT / 12 PT.", "organizer": { "@type": "Organization", "name": "Free Karmelo Campaign", "url": "https://freekarmelo.net" }, "location": { "@type": "Place", "name": "Cities nationwide — verified local actions listed on freekarmelo.net/events", "address": "United States" } }
+ { "@context": "https://schema.org", "@type": "Event", "name": "Karmelo Teach-In", "startDate": "2026-08-02", "eventStatus": "https://schema.org/EventCompleted", "eventAttendanceMode": "https://schema.org/MixedEventAttendanceMode", "url": "https://freekarmelo.net/events", "description": "Shared facts, campaign language, and the Black August frame.", "organizer": { "@type": "Organization", "name": "Free Karmelo Campaign", "url": "https://freekarmelo.net" }, "location": { "@type": "VirtualLocation", "url": "https://freekarmelo.net/events" } },
+ { "@context": "https://schema.org", "@type": "Event", "name": "Motion for New Trial — State v. Karmelo Sincere Anthony", "startDate": "2026-08-20T09:00:00-05:00", "eventStatus": "https://schema.org/EventCompleted", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "url": "https://freekarmelo.net/events", "description": "Motion for a new trial heard Aug 20, 2026; denied Aug 22, 2026 in a half-page order with no explanation; the 35-year sentence stands; the appeal is now live before the Fifth District Court of Appeals in Dallas.", "organizer": { "@type": "Organization", "name": "Free Karmelo Campaign", "url": "https://freekarmelo.net" }, "location": { "@type": "Place", "name": "Collin County Courthouse", "address": "McKinney, TX" } }
 ]</script>
 <style>
 html{scroll-behavior:smooth}
@@ -202,35 +200,18 @@ html.fk-cinema-ready .fk-starfield i{animation:fkTwinkle var(--fk-t,4s) ease-in-
         <a href="#e5form" class="fk-btn-purple" style="display:inline-block;padding:16px 30px;border:1px solid rgba(167,139,250,.4);color:#C9B2FF;font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.22em;background:rgba(139,92,246,.1)">START A LOCAL ACTION</a>
       </div>
       <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.18em;color:#6E6284;display:flex;flex-wrap:wrap;gap:8px 22px">
-        <span>LAST VERIFIED UPDATE · <span id="fkLastUpdate">AUG 1, 2026</span></span>
         <span style="color:#D9B36C">SOME DETAILS PENDING VERIFICATION</span>
       </div>
-    </div>
-    <div class="fk-depth" data-fk-speed="0.18" style="flex:1 1 350px;min-width:0;background:#150E1E;border:1px solid rgba(167,139,250,.18);box-shadow:0 24px 60px rgba(0,0,0,.5);padding:34px 34px 30px">
-      <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.3em;color:#A78BFA;margin-bottom:16px">NEXT PUBLIC EVENT</div>
-      <div id="fkNextName" style="font-family:'Cormorant Garamond',serif;font-weight:600;font-size:34px;line-height:1.1;margin-bottom:6px">Worldwide Solidarity Rallies</div>
-      <div id="fkNextDate" style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.16em;color:#B4A8C6;margin-bottom:24px">SATURDAY · AUG 29, 2026 · 3PM ET / 2 CT / 1 MT / 12 PT</div>
-      <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:24px">
-        <div style="background:#0E0913;border:1px solid rgba(167,139,250,.14);padding:14px 6px;text-align:center"><div id="fkCdD" class="fk-cd-glow" style="font-family:'IBM Plex Mono',monospace;font-size:26px;font-weight:600;color:#E3C88F">00</div><div style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.26em;color:#6E6284;margin-top:6px">DAYS</div></div>
-        <div style="background:#0E0913;border:1px solid rgba(167,139,250,.14);padding:14px 6px;text-align:center"><div id="fkCdH" class="fk-cd-glow" style="font-family:'IBM Plex Mono',monospace;font-size:26px;font-weight:600;color:#E3C88F">00</div><div style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.26em;color:#6E6284;margin-top:6px">HRS</div></div>
-        <div style="background:#0E0913;border:1px solid rgba(167,139,250,.14);padding:14px 6px;text-align:center"><div id="fkCdM" class="fk-cd-glow" style="font-family:'IBM Plex Mono',monospace;font-size:26px;font-weight:600;color:#E3C88F">00</div><div style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.26em;color:#6E6284;margin-top:6px">MIN</div></div>
-        <div style="background:#0E0913;border:1px solid rgba(167,139,250,.14);padding:14px 6px;text-align:center"><div id="fkCdS" class="fk-cd-glow" style="font-family:'IBM Plex Mono',monospace;font-size:26px;font-weight:600;color:#E3C88F">00</div><div style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.26em;color:#6E6284;margin-top:6px">SEC</div></div>
-      </div>
-      <div style="display:flex;gap:10px">
-        <button id="fkIcsNext" class="fk-btn-gold" style="flex:1;padding:13px 10px;background:none;border:1px solid rgba(217,179,108,.4);color:#E3C88F;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.2em;cursor:pointer">ADD TO CALENDAR</button>
-        <a href="#timeline" class="fk-btn-purple" style="flex:1;padding:13px 10px;border:1px solid rgba(167,139,250,.3);color:#C9B2FF;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.2em;text-align:center;background:none">FULL CALENDAR</a>
-      </div>
-      <div style="margin-top:18px;padding-top:16px;border-top:1px solid rgba(167,139,250,.12);font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.14em;color:#6E6284;line-height:1.7">STATUS · <span style="color:#E3C88F">FORMAT &amp; LOCATION PENDING</span><br>DETAILS POST HERE THE MOMENT THEY ARE VERIFIED.</div>
     </div>
   </div>
 </section>
 
 <section id="timeline" class="fk-scene" style="border-top:1px solid rgba(167,139,250,.12);scroll-margin-top:80px">
   <div style="max-width:1180px;margin:0 auto;padding:92px 32px 100px">
-    <div class="fk-rise" style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.3em;color:#A78BFA;margin-bottom:14px">AUGUST 2026 · PUBLIC CALENDAR</div>
+    <div class="fk-rise" style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.3em;color:#A78BFA;margin-bottom:14px">AUGUST 2026 · ON THE RECORD</div>
     <div class="fk-rule-draw" style="height:1px;background:linear-gradient(90deg,rgba(217,179,108,.5),transparent);margin-bottom:54px"></div>
     <div style="display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:18px;margin-bottom:54px">
-      <h2 class="fk-rise" style="font-family:'Cormorant Garamond',serif;font-weight:600;font-size:52px;line-height:1.05;margin:0">Five public moments.<br><em style="color:#D9B36C;font-weight:500">One destination.</em></h2>
+      <h2 class="fk-rise" style="font-family:'Cormorant Garamond',serif;font-weight:600;font-size:52px;line-height:1.05;margin:0">Two public moments.<br><em style="color:#D9B36C;font-weight:500">On the record.</em></h2>
       <div class="fk-rise" style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.16em;color:#6E6284;max-width:320px;line-height:1.8">EVERY LISTING CARRIES A VERIFICATION STATUS. CONFIRMED MEANS THE COURT RECORD VERIFIES IT — DETAILS FOLLOW AS THEY ARE CLEARED.</div>
     </div>
 
@@ -244,106 +225,25 @@ html.fk-cinema-ready .fk-starfield i{animation:fkTwinkle var(--fk-t,4s) ease-in-
           <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.14em;color:#6E6284">SERIES · NEXT SESSION TBA &nbsp;·&nbsp; ANNOUNCED TO THE LIST FIRST</div>
         </div>
         <div style="flex:0 1 226px;display:flex;flex-direction:column;gap:10px">
-          <button data-ics="teachin" class="fk-btn-gold" style="padding:12px 10px;background:none;border:1px solid rgba(217,179,108,.4);color:#E3C88F;font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.2em;cursor:pointer">ADD TO CALENDAR</button>
           <a href="teach-in.html" class="fk-btn-purple" style="padding:12px 10px;border:1px solid rgba(167,139,250,.25);color:#A78BFA;font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.2em;text-align:center;background:none">SEE THE RECAP →</a>
         </div>
       </div>
 
-      <!-- Row 2: Aug 19 Motion to Recuse (COURT-VERIFIED) -->
-      <div style="display:flex;flex-wrap:wrap;gap:20px 28px;padding:34px 0;border-bottom:1px solid rgba(167,139,250,.14);align-items:flex-start">
-        <div style="flex:0 0 150px"><div style="font-family:'IBM Plex Mono',monospace;font-size:24px;font-weight:600;color:#A78BFA;letter-spacing:.06em">AUG 19</div><div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.26em;color:#6E6284;margin-top:6px">WEDNESDAY</div></div>
-        <div style="flex:1 1 340px;min-width:0">
-          <div style="display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:10px"><a href="/hearings" style="color:inherit;text-decoration:none"><span style="font-size:21px;font-weight:700;letter-spacing:-.01em;border-bottom:1px solid rgba(167,139,250,.45)">Motion to Recuse</span></a><span style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.2em;padding:5px 10px;color:#C9B2FF;border:1px solid rgba(167,139,250,.4);background:rgba(139,92,246,.12)">CONFIRMED — COLLIN COUNTY CASE RECORD</span></div>
-          <p style="margin:0 0 12px;font-size:14.5px;line-height:1.65;color:#B4A8C6;max-width:560px;font-weight:500">Judge Sid Harle presides over the motion to recuse Judge John Roach. We publish holding language only — verified status follows adjournment and legal review.</p>
-          <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.14em;color:#D9B36C">COLLIN COUNTY, TX · 9:00 AM CT · PUBLIC ACCESS &amp; POSTURE · TBA</div>
-        </div>
-        <div style="flex:0 1 226px;display:flex;flex-direction:column;gap:10px">
-          <button data-ics="recuse" class="fk-btn-gold" style="padding:12px 10px;background:none;border:1px solid rgba(217,179,108,.4);color:#E3C88F;font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.2em;cursor:pointer">ADD TO CALENDAR</button>
-          <a href="#updates" class="fk-btn-purple" style="padding:12px 10px;border:1px solid rgba(167,139,250,.25);color:#9C8FB0;font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.2em;text-align:center;background:none">FOLLOW VERIFIED UPDATES</a>
-        </div>
-      </div>
-
-      <!-- Row 3: Aug 20 Motion for New Trial (COURT-VERIFIED) -->
+      <!-- Row 3: Aug 20 Motion for New Trial (DECIDED AUG 22) -->
       <div style="display:flex;flex-wrap:wrap;gap:20px 28px;padding:34px 0;border-bottom:1px solid rgba(167,139,250,.14);align-items:flex-start">
         <div style="flex:0 0 150px"><div style="font-family:'IBM Plex Mono',monospace;font-size:24px;font-weight:600;color:#A78BFA;letter-spacing:.06em">AUG 20</div><div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.26em;color:#6E6284;margin-top:6px">THURSDAY</div></div>
         <div style="flex:1 1 340px;min-width:0">
           <div style="display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:10px"><a href="/hearings" style="color:inherit;text-decoration:none"><span style="font-size:21px;font-weight:700;letter-spacing:-.01em;border-bottom:1px solid rgba(167,139,250,.45)">Motion for New Trial</span></a><span style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.2em;padding:5px 10px;color:#C9B2FF;border:1px solid rgba(167,139,250,.4);background:rgba(139,92,246,.12)">CONFIRMED — COLLIN COUNTY CASE RECORD</span></div>
-          <p style="margin:0 0 12px;font-size:14.5px;line-height:1.65;color:#B4A8C6;max-width:560px;font-weight:500">The motion for a new trial is heard. The Aug. 20 judge and courtroom remain to be assigned. No outcome language publishes until legal and fact-check review confirms what occurred.</p>
-          <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.14em;color:#D9B36C">COLLIN COUNTY, TX · 9:00 AM CT · COURTROOM · TBA</div>
+          <p style="margin:0 0 12px;font-size:14.5px;line-height:1.65;color:#B4A8C6;max-width:560px;font-weight:500">The motion for a new trial was heard Aug 20, 2026 and denied Aug 22, 2026 in a half-page order with no explanation. The 35-year sentence stands. The appeal is now live before the Fifth District Court of Appeals in Dallas; no argument date has been set.</p>
+          <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.14em;color:#D9B36C">DECIDED AUG 22, 2026 · 35-YEAR SENTENCE STANDS · APPEAL LIVE</div>
         </div>
         <div style="flex:0 1 226px;display:flex;flex-direction:column;gap:10px">
-          <button data-ics="newtrial" class="fk-btn-gold" style="padding:12px 10px;background:none;border:1px solid rgba(217,179,108,.4);color:#E3C88F;font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.2em;cursor:pointer">ADD TO CALENDAR</button>
           <a href="#updates" class="fk-btn-purple" style="padding:12px 10px;border:1px solid rgba(167,139,250,.25);color:#9C8FB0;font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.2em;text-align:center;background:none">FOLLOW VERIFIED UPDATES</a>
         </div>
       </div>
 
-      <!-- Row 4: Post-Hearing Status Release (RAPID RESPONSE — no hard date) -->
-      <div style="display:flex;flex-wrap:wrap;gap:20px 28px;padding:34px 0;border-bottom:1px solid rgba(167,139,250,.14);align-items:flex-start;background:linear-gradient(90deg,rgba(217,179,108,.045),transparent 60%)">
-        <div style="flex:0 0 150px"><div style="font-family:'IBM Plex Mono',monospace;font-size:24px;font-weight:600;color:#D9B36C;letter-spacing:.06em">AUG 20+</div><div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.26em;color:#6E6284;margin-top:6px">POST-HEARING</div></div>
-        <div style="flex:1 1 340px;min-width:0">
-          <div style="display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:10px"><span style="font-size:21px;font-weight:700;letter-spacing:-.01em">Post-Hearing Status Release</span><span style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.2em;padding:5px 10px;color:#F2EDF7;border:1px solid rgba(242,237,247,.3);background:rgba(242,237,247,.06)">RAPID RESPONSE</span></div>
-          <p style="margin:0 0 12px;font-size:14.5px;line-height:1.65;color:#B4A8C6;max-width:560px;font-weight:500">Verified status publishes after adjournment and legal review. The dedicated post-hearing flyer and verified status drop here — what happened, what it means, and the next action.</p>
-          <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.14em;color:#6E6284">PUBLISHES ON THIS PAGE + EMAIL LIST · NO HARD DATE</div>
-        </div>
-        <div style="flex:0 1 226px;display:flex;flex-direction:column;gap:10px">
-          <a href="#updates" class="fk-btn-purple" style="padding:12px 10px;border:1px solid rgba(167,139,250,.3);color:#C9B2FF;font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.2em;text-align:center;background:none">GET IT BY EMAIL</a>
-          <a href="#share" class="fk-btn-gold" style="padding:12px 10px;background:none;border:1px solid rgba(217,179,108,.4);color:#E3C88F;font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.2em;text-align:center">SHARE THE PAGE</a>
-        </div>
-      </div>
-
-      <!-- Row 5: Aug 29 Worldwide Solidarity Rallies -->
-      <div style="display:flex;flex-wrap:wrap;gap:20px 28px;padding:34px 0;border-bottom:1px solid rgba(167,139,250,.14);align-items:flex-start">
-        <div style="flex:0 0 150px"><div style="font-family:'IBM Plex Mono',monospace;font-size:24px;font-weight:600;color:#A78BFA;letter-spacing:.06em">AUG 29</div><div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.26em;color:#6E6284;margin-top:6px">SATURDAY</div></div>
-        <div style="flex:1 1 340px;min-width:0">
-          <div style="display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:10px"><span style="font-size:21px;font-weight:700;letter-spacing:-.01em">Worldwide Solidarity Rallies</span><span style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.2em;padding:5px 10px;color:#C9B2FF;border:1px solid rgba(167,139,250,.4);background:rgba(139,92,246,.12)">TIME CONFIRMED</span></div>
-          <p style="margin:0 0 12px;font-size:14.5px;line-height:1.65;color:#B4A8C6;max-width:560px;font-weight:500">On Aug. 29, communities gather in synchronized public solidarity. Find a verified local action — or submit one for review — at FreeKarmelo.net/events.</p>
-          <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.14em;color:#D9B36C">3:00 PM ET · 2:00 CT · 1:00 MT · 12:00 PT</div>
-        </div>
-        <div style="flex:0 1 226px;display:flex;flex-direction:column;gap:10px">
-          <button data-ics="rally" class="fk-btn-grad" style="padding:12px 10px;background:linear-gradient(135deg,#8B5CF6,#6D3FD1);border:none;color:#fff;font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.2em;cursor:pointer">ADD TO CALENDAR</button>
-          <a href="#rally" class="fk-btn-purple" style="padding:12px 10px;border:1px solid rgba(167,139,250,.25);color:#9C8FB0;font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.2em;text-align:center;background:none">FIND A LOCAL ACTION</a>
-        </div>
-      </div>
     </div>
     <div class="fk-rise" style="margin-top:26px;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:18px;color:#9C8FB0">Dates and access details are published only after verification. When something changes, this calendar changes first.</div>
-  </div>
-</section>
-
-<section id="rally" class="fk-scene" style="background:#150E1E;border-top:1px solid rgba(167,139,250,.14);border-bottom:1px solid rgba(167,139,250,.14);scroll-margin-top:80px">
-  <div style="max-width:1180px;margin:0 auto;padding:96px 32px;display:flex;flex-wrap:wrap;gap:56px 64px;align-items:center">
-    <div style="flex:1 1 450px;min-width:0">
-      <div class="fk-rise" style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.3em;color:#D9B36C;margin-bottom:16px">FEATURED · SATURDAY, AUG 29, 2026</div>
-      <h2 class="fk-rise" style="font-family:'Cormorant Garamond',serif;font-weight:600;font-size:54px;line-height:1.05;margin:0 0 18px">One hour.<br>Every timezone.<br><em style="color:#A78BFA;font-weight:500">Every block.</em></h2>
-      <p class="fk-rise" style="font-size:15px;line-height:1.7;color:#B4A8C6;max-width:480px;margin:0 0 30px;font-weight:500">National solidarity rallies, synchronized to a single hour. Attend one near you, or put your city on the map — the toolkit carries everything an organizer needs. South Florida supporters can also connect with <a href="https://blmmiami.com/" style="color:#b393c9;text-decoration:underline;">the Miami organizing hub</a> to plug into local efforts.</p>
-      <div class="fk-cascade" style="display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(167,139,250,.18);border:1px solid rgba(167,139,250,.18);max-width:480px;margin-bottom:16px">
-        <div style="background:#0E0913;padding:16px 8px;text-align:center"><div style="font-family:'IBM Plex Mono',monospace;font-size:19px;font-weight:600;color:#F2EDF7">3:00<span style="font-size:11px;color:#9C8FB0"> PM</span></div><div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.3em;color:#A78BFA;margin-top:6px">ET</div></div>
-        <div style="background:#0E0913;padding:16px 8px;text-align:center"><div style="font-family:'IBM Plex Mono',monospace;font-size:19px;font-weight:600;color:#F2EDF7">2:00<span style="font-size:11px;color:#9C8FB0"> PM</span></div><div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.3em;color:#A78BFA;margin-top:6px">CT</div></div>
-        <div style="background:#0E0913;padding:16px 8px;text-align:center"><div style="font-family:'IBM Plex Mono',monospace;font-size:19px;font-weight:600;color:#F2EDF7">1:00<span style="font-size:11px;color:#9C8FB0"> PM</span></div><div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.3em;color:#A78BFA;margin-top:6px">MT</div></div>
-        <div style="background:#0E0913;padding:16px 8px;text-align:center"><div style="font-family:'IBM Plex Mono',monospace;font-size:19px;font-weight:600;color:#F2EDF7">12:00<span style="font-size:11px;color:#9C8FB0"> PM</span></div><div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.3em;color:#A78BFA;margin-top:6px">PT</div></div>
-      </div>
-      <div id="fkRallyLocal" style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.16em;color:#E3C88F;margin-bottom:30px">YOUR LOCAL TIME · 3:00 PM ET</div>
-      <div style="display:flex;flex-wrap:wrap;gap:14px">
-        <button data-ics="rally" class="fk-btn-grad" style="padding:15px 26px;background:linear-gradient(135deg,#8B5CF6,#6D3FD1);border:none;color:#fff;font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.22em;cursor:pointer;box-shadow:0 8px 28px rgba(124,92,214,.35)">ADD TO CALENDAR</button>
-        <a href="#e5form" class="fk-btn-gold" style="padding:15px 26px;border:1px solid rgba(217,179,108,.4);color:#E3C88F;font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.22em;background:none">HOST ONE IN YOUR CITY</a>
-      </div>
-    </div>
-    <div style="flex:1 1 380px;min-width:0">
-      <div class="fk-float" style="position:relative;border:1px solid rgba(167,139,250,.2);padding:10px;background:#0E0913;overflow:hidden">
-        <img src="assets/teachin/teachin-group.jpeg" alt="Organizers and supporters at the first Karmelo Teach-In — FREE KARMELO shirts, fists raised — Pan African Connection Bookstore, Dallas, August 2026." style="display:block;width:100%;aspect-ratio:4/3;object-fit:cover;height:auto">
-      </div>
-      <div style="display:flex;justify-content:space-between;gap:16px;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.22em;color:#6E6284;margin-top:12px"><span>APPROVED IMAGERY ONLY</span><span style="color:#A78BFA">WEAR PURPLE — HIS COLOR</span></div>
-      <div style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.14em;color:#5E5273;margin-top:6px">PHOTO: FREE KARMELO CAMPAIGN · TEACH-IN NO. 001</div>
-      <div id="fkActionsPanel" style="margin-top:28px;border:1px solid rgba(167,139,250,.16);background:#0E0913;padding:26px 28px">
-        <div style="display:flex;justify-content:space-between;align-items:baseline;gap:14px;margin-bottom:14px"><span style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.28em;color:#A78BFA">VERIFIED LOCAL ACTIONS</span><span style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.18em;color:#E3C88F">LISTINGS PENDING</span></div>
-        <div id="fkActionsPending">
-          <p style="margin:0 0 14px;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:18px;line-height:1.55;color:#9C8FB0">City listings appear here as organizers are verified — reviewed before publishing, never automatic.</p>
-          <a href="#e5form" class="fk-link-dim" style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.2em;color:#E3C88F;border-bottom:1px solid rgba(217,179,108,.4);padding-bottom:3px">BE THE FIRST — SUBMIT YOUR CITY →</a>
-        </div>
-        <div id="fkActionsLive" style="display:none">
-          <div style="display:flex;flex-wrap:wrap;gap:8px" id="fkActionChips"></div>
-        </div>
-      </div>
-    </div>
   </div>
 </section>
 
@@ -356,7 +256,7 @@ html.fk-cinema-ready .fk-starfield i{animation:fkTwinkle var(--fk-t,4s) ease-in-
       <a href="#timeline" class="fk-hover-card" style="display:block;background:#150E1E;border:1px solid rgba(167,139,250,.14);padding:28px;color:inherit">
         <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#D9B36C;letter-spacing:.2em;margin-bottom:18px">01</div>
         <div style="font-size:17px;font-weight:700;margin-bottom:8px;color:#F2EDF7">Attend an Event</div>
-        <div style="font-size:13.5px;line-height:1.6;color:#9C8FB0;font-weight:500">Show up for the teach-in or an Aug 29 rally near you.</div>
+        <div style="font-size:13.5px;line-height:1.6;color:#9C8FB0;font-weight:500">Show up for the next teach-in or a solidarity action near you.</div>
       </a>
       <a href="#e5form" class="fk-hover-card" style="display:block;background:#150E1E;border:1px solid rgba(167,139,250,.14);padding:28px;color:inherit">
         <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#D9B36C;letter-spacing:.2em;margin-bottom:18px">02</div>
@@ -395,7 +295,7 @@ html.fk-cinema-ready .fk-starfield i{animation:fkTwinkle var(--fk-t,4s) ease-in-
           <div><label style="display:block;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.24em;color:#9C8FB0;margin-bottom:9px" for="fkFEmail">EMAIL *</label><input id="fkFEmail" type="email" placeholder="you@example.org" style="width:100%;box-sizing:border-box;background:#0E0913;border:1px solid rgba(167,139,250,.25);color:#F2EDF7;padding:13px 14px;font-size:13px;outline:none"></div>
           <div><label style="display:block;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.24em;color:#9C8FB0;margin-bottom:9px" for="fkFCity">CITY / STATE *</label><input id="fkFCity" placeholder="e.g. Dallas, TX" style="width:100%;box-sizing:border-box;background:#0E0913;border:1px solid rgba(167,139,250,.25);color:#F2EDF7;padding:13px 14px;font-size:13px;outline:none"></div>
           <div><label style="display:block;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.24em;color:#9C8FB0;margin-bottom:9px" for="fkFOrg">ORGANIZATION (OPTIONAL)</label><input id="fkFOrg" placeholder="Group, congregation, campus…" style="width:100%;box-sizing:border-box;background:#0E0913;border:1px solid rgba(167,139,250,.25);color:#F2EDF7;padding:13px 14px;font-size:13px;outline:none"></div>
-          <div><label style="display:block;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.24em;color:#9C8FB0;margin-bottom:9px" for="fkFType">ACTION TYPE</label><select id="fkFType" style="width:100%;box-sizing:border-box;background:#0E0913;border:1px solid rgba(167,139,250,.25);color:#F2EDF7;padding:13px 14px;font-size:13px;outline:none"><option>Aug 29 rally or vigil</option><option>Teach-in</option><option>Court support</option><option>Community conversation</option><option>Other solidarity action</option></select></div>
+          <div><label style="display:block;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.24em;color:#9C8FB0;margin-bottom:9px" for="fkFType">ACTION TYPE</label><select id="fkFType" style="width:100%;box-sizing:border-box;background:#0E0913;border:1px solid rgba(167,139,250,.25);color:#F2EDF7;padding:13px 14px;font-size:13px;outline:none"><option>Rally or vigil</option><option>Teach-in</option><option>Court support</option><option>Community conversation</option><option>Other solidarity action</option></select></div>
           <div><label style="display:block;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.24em;color:#9C8FB0;margin-bottom:9px" for="fkFDate">TARGET DATE</label><input id="fkFDate" type="date" style="width:100%;box-sizing:border-box;background:#0E0913;border:1px solid rgba(167,139,250,.25);color:#F2EDF7;padding:12px 14px;font-size:13px;outline:none;color-scheme:dark"></div>
         </div>
         <div style="margin-bottom:20px"><label style="display:block;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.24em;color:#9C8FB0;margin-bottom:9px" for="fkFNotes">WHAT ARE YOU PLANNING?</label><textarea id="fkFNotes" rows="3" placeholder="Venue ideas, expected turnout, accessibility plans, what support you need…" style="width:100%;box-sizing:border-box;background:#0E0913;border:1px solid rgba(167,139,250,.25);color:#F2EDF7;padding:13px 14px;font-size:13px;outline:none;resize:vertical"></textarea></div>
@@ -439,8 +339,8 @@ html.fk-cinema-ready .fk-starfield i{animation:fkTwinkle var(--fk-t,4s) ease-in-
       <p class="fk-rise" style="font-size:15px;line-height:1.7;color:#B4A8C6;max-width:520px;margin:0 0 40px;font-weight:500">Locked campaign identity, editable local fields. Fact-checked language so partners can share without touching core case wording.</p>
       <div style="border-top:1px solid rgba(167,139,250,.14)">
         <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px;padding:22px 0;border-bottom:1px solid rgba(167,139,250,.14)">
-          <div><div style="font-size:15.5px;font-weight:700;margin-bottom:5px">Master events flyer</div><div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.16em;color:#6E6284">VERTICAL · SQUARE · STORY · PRINT-SAFE</div></div>
-          <a href="events-flyer.html" class="fk-btn-gold" style="padding:11px 18px;border:1px solid rgba(217,179,108,.4);color:#E3C88F;font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.2em;background:none">VIEW MASTER →</a>
+          <div><div style="font-size:15.5px;font-weight:700;margin-bottom:5px">Master events flyer</div><div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.16em;color:#6E6284">VERTICAL · SQUARE · STORY · ARCHIVED AUGUST 2026 RECORD</div></div>
+          <a href="events-flyer.html" class="fk-btn-gold" style="padding:11px 18px;border:1px solid rgba(217,179,108,.4);color:#E3C88F;font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.2em;background:none">VIEW THE ARCHIVED SET →</a>
         </div>
         <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px;padding:22px 0;border-bottom:1px solid rgba(167,139,250,.14)">
           <div><div style="font-size:15.5px;font-weight:700;margin-bottom:5px">Organizer toolkit</div><div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.16em;color:#6E6284">RUN-OF-SHOW · SAFETY · ACCESSIBILITY · PRESS</div></div>
@@ -496,7 +396,7 @@ html.fk-cinema-ready .fk-starfield i{animation:fkTwinkle var(--fk-t,4s) ease-in-
         <img src="assets/share-card.png" alt="Free Karmelo, Free Them All. Black August 2026. Aug 2 teach-in, Aug 19 motion to recuse, Aug 20 motion for new trial, Aug 29 worldwide solidarity rallies at 3 PM ET. freekarmelo.net/events" style="display:block;width:100%;height:auto">
         <div style="padding:14px 12px 8px">
           <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.2em;color:#6E6284;margin-bottom:8px">FREEKARMELO.NET</div>
-          <div style="font-size:14.5px;font-weight:700;color:#F2EDF7;margin-bottom:6px">Free Karmelo · Free Them All · Black August 2026 — Events</div>
+          <div style="font-size:14.5px;font-weight:700;color:#F2EDF7;margin-bottom:6px">Events — Free Karmelo · Free Them All</div>
           <div style="font-size:12.5px;line-height:1.6;color:#9C8FB0;font-weight:500">One reliable place to understand what is happening, choose an action, and get approved materials.</div>
         </div>
       </div>
@@ -504,24 +404,10 @@ html.fk-cinema-ready .fk-starfield i{animation:fkTwinkle var(--fk-t,4s) ease-in-
       <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.28em;color:#A78BFA;margin-bottom:6px;padding-bottom:14px;border-bottom:1px solid rgba(167,139,250,.14)">APPROVED MESSAGE BANK</div>
       <div style="border-bottom:1px solid rgba(167,139,250,.14);padding:22px 0">
         <div style="display:flex;justify-content:space-between;align-items:center;gap:14px;margin-bottom:12px">
-          <span style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.24em;color:#A78BFA">01 · FEED POST</span>
+          <span style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.24em;color:#A78BFA">01 · HEARING-DAY HOLDING LINE</span>
           <button data-cap="A" class="fk-btn-gold fk-copy-cap" style="padding:8px 14px;background:none;border:1px solid rgba(217,179,108,.35);color:#E3C88F;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.18em;cursor:pointer;flex:none">COPY</button>
         </div>
-        <p style="margin:0;font-size:13.5px;line-height:1.7;color:#B4A8C6;font-weight:500">Free Karmelo. Free Them All. Black August 2026. National solidarity rallies Aug 29 — 3 PM ET / 2 CT / 1 MT / 12 PT. Find one near you or start your own: freekarmelo.net/events #FreeKarmelo #BelieveKarmelo</p>
-      </div>
-      <div style="border-bottom:1px solid rgba(167,139,250,.14);padding:22px 0">
-        <div style="display:flex;justify-content:space-between;align-items:center;gap:14px;margin-bottom:12px">
-          <span style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.24em;color:#A78BFA">02 · ORGANIZER ASK</span>
-          <button data-cap="B" class="fk-btn-gold fk-copy-cap" style="padding:8px 14px;background:none;border:1px solid rgba(217,179,108,.35);color:#E3C88F;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.18em;cursor:pointer;flex:none">COPY</button>
-        </div>
-        <p style="margin:0;font-size:13.5px;line-height:1.7;color:#B4A8C6;font-weight:500">We are organizing for Black August. Karmelo's post-trial hearings are on the August calendar, and Aug 29 is a synchronized worldwide day of action. Host a teach-in, vigil, or rally in your city — approved materials and the local-action form are at freekarmelo.net/events.</p>
-      </div>
-      <div style="border-bottom:1px solid rgba(167,139,250,.14);padding:22px 0">
-        <div style="display:flex;justify-content:space-between;align-items:center;gap:14px;margin-bottom:12px">
-          <span style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.24em;color:#A78BFA">03 · HEARING-DAY HOLDING LINE</span>
-          <button data-cap="C" class="fk-btn-gold fk-copy-cap" style="padding:8px 14px;background:none;border:1px solid rgba(217,179,108,.35);color:#E3C88F;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.18em;cursor:pointer;flex:none">COPY</button>
-        </div>
-        <p style="margin:0;font-size:13.5px;line-height:1.7;color:#B4A8C6;font-weight:500">Post-trial hearings are on the August calendar. This campaign publishes verified information only — status, access, and next steps post at freekarmelo.net/events after legal and fact-check review. Nothing before it is confirmed.</p>
+        <p style="margin:0;font-size:13.5px;line-height:1.7;color:#B4A8C6;font-weight:500">The August post-trial hearings are over. This campaign publishes verified information only — status and next steps post at freekarmelo.net/events after legal and fact-check review. Nothing before it is confirmed.</p>
       </div>
       <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;color:#6E6284;margin-top:18px;line-height:1.9">DO NOT SHARE THE MUGSHOT · POST THE REAL KARMELO · KEEP VERIFIED FACTS DISTINCT FROM CAMPAIGN POSITIONS</div>
     </div>
@@ -534,8 +420,7 @@ html.fk-cinema-ready .fk-starfield i{animation:fkTwinkle var(--fk-t,4s) ease-in-
       <div class="fk-rise" style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.3em;color:#A78BFA;margin-bottom:14px">UPDATES</div>
       <h2 class="fk-rise" style="font-family:'Cormorant Garamond',serif;font-weight:600;font-size:50px;line-height:1.06;margin:0 0 26px">Verified, <em style="color:#D9B36C;font-weight:500">or unpublished.</em></h2>
       <div style="border:1px solid rgba(167,139,250,.18);background:#150E1E;padding:28px 30px;margin-bottom:26px">
-        <div style="display:flex;justify-content:space-between;align-items:center;gap:14px;margin-bottom:14px"><span style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.2em;padding:5px 10px;color:#E3C88F;border:1px solid rgba(217,179,108,.35);background:rgba(217,179,108,.08)">LATEST VERIFIED UPDATE</span><span style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.18em;color:#6E6284">AUG 1, 2026</span></div>
-        <p style="margin:0;font-family:'Cormorant Garamond',serif;font-size:21px;line-height:1.55;color:#E9E2F2">Confirmed: the motion to recuse Judge John Roach is set for Aug. 19 at 9:00 a.m.; the motion for a new trial is set for Aug. 20 at 9:00 a.m. in Collin County. The Aug. 20 judge and courtroom remain to be assigned. Verified status publishes after adjournment and legal review.</p>
+        <p style="margin:0;font-family:'Cormorant Garamond',serif;font-size:21px;line-height:1.55;color:#E9E2F2">The motion for a new trial was heard Aug 20, 2026 and denied Aug 22, 2026 in a half-page order with no explanation. The 35-year sentence stands. The appeal is now live before the Fifth District Court of Appeals in Dallas; no argument date has been set.</p>
       </div>
       <div style="border:1px solid rgba(167,139,250,.18);background:#150E1E;padding:28px 30px">
         <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.28em;color:#A78BFA;margin-bottom:14px">GET VERIFIED UPDATES</div>
@@ -559,7 +444,7 @@ html.fk-cinema-ready .fk-starfield i{animation:fkTwinkle var(--fk-t,4s) ease-in-
             </div>
           </div>
         </div>
-        <div id="fkEmailDone" style="display:none"><p style="margin:0;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:19px;color:#C9B2FF">You're on the list. The Aug 20 verified status will reach your inbox first.</p><p id="fkEmailDoneLetter" style="display:none;margin:12px 0 0;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:16px;color:#E3C88F">You're on the letter effort — details come with your confirmation.</p></div>
+        <div id="fkEmailDone" style="display:none"><p style="margin:0;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:19px;color:#C9B2FF">You're on the list. The next verified update will reach your inbox first.</p><p id="fkEmailDoneLetter" style="display:none;margin:12px 0 0;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:16px;color:#E3C88F">You're on the letter effort — details come with your confirmation.</p></div>
         <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;color:#6E6284;margin-top:14px;line-height:1.8">HEARING STATUS + NEXT ACTIONS ONLY. NO NOISE. UNSUBSCRIBE ANYTIME.</div>
       </div>
       <div style="margin-top:26px;padding:20px 22px;border:1px solid rgba(217,179,108,.22);background:rgba(217,179,108,.04);font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;color:#9C8FB0;line-height:1.8">
@@ -570,7 +455,7 @@ html.fk-cinema-ready .fk-starfield i{animation:fkTwinkle var(--fk-t,4s) ease-in-
       <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.28em;color:#6E6284;margin-bottom:20px;padding-bottom:14px;border-bottom:1px solid rgba(167,139,250,.14)">QUESTIONS SUPPORTERS ASK</div>
       <details style="border-bottom:1px solid rgba(167,139,250,.14);padding:20px 0">
         <summary style="display:flex;justify-content:space-between;align-items:center;gap:16px;font-size:15.5px;font-weight:700;color:#F2EDF7">When do hearing outcomes post here?<span style="font-family:'IBM Plex Mono',monospace;color:#D9B36C;font-size:16px">+</span></summary>
-        <p style="margin:14px 0 0;font-size:13.5px;line-height:1.7;color:#9C8FB0;font-weight:500">After each adjournment, once legal and fact-check review confirms what occurred and what may safely be said. The dedicated post-hearing release carries the full verified status.</p>
+        <p style="margin:14px 0 0;font-size:13.5px;line-height:1.7;color:#9C8FB0;font-weight:500">The motion for a new trial was heard Aug 20 and denied Aug 22, 2026 — that outcome is posted in Updates above. Any further verified status posts here once legal and fact-check review confirms what occurred.</p>
       </details>
       <details style="border-bottom:1px solid rgba(167,139,250,.14);padding:20px 0">
         <summary style="display:flex;justify-content:space-between;align-items:center;gap:16px;font-size:15.5px;font-weight:700;color:#F2EDF7">Can I show support during the hearings?<span style="font-family:'IBM Plex Mono',monospace;color:#D9B36C;font-size:16px">+</span></summary>
@@ -615,7 +500,6 @@ const FK_CONFIG = {
   hearingBanner: "watch",        // "none" | "watch" | "live"
   localActionsLive: false,       // false = pending copy, true = verified city chips
   verifiedCities: [],            // populated when localActionsLive = true
-  lastUpdate: "AUG 1, 2026",
   // E5FORM endpoint — empty until the orchestrator delivers the live worker URL.
   // While empty, the form submits gracefully (client-side success state, no network call).
   FK_FORM_ENDPOINT: "https://e5-fk-events.yisraelleemccartney.workers.dev/submit",
@@ -623,22 +507,17 @@ const FK_CONFIG = {
   FK_SIGNUP_ENDPOINT: "https://e5-fk-events.yisraelleemccartney.workers.dev/submit"
 };
 
-// ═══ Event data (court-verified Aug 19 / Aug 20) ═══
+// ═══ Event data (court-verified Aug 2 / Aug 20) ═══
 const FK_EVENTS = [
   { key: "teachin", name: "Karmelo Teach-In", date: "SUNDAY · AUG 02, 2026 · TIME TBA", allDay: "20260802", desc: "Teach-in series — No. 001 held Aug 2, Pan African Connection, Dallas. Recap + next session: freekarmelo.net/teach-in" },
-  { key: "recuse", name: "Motion to Recuse", date: "WEDNESDAY · AUG 19, 2026 · 9:00 AM CT", utc: "20260819T140000Z", end: "20260819T150000Z", desc: "Motion to Recuse hearing — Judge Sid Harle presiding. Collin County, TX. Verified status posts at freekarmelo.net/events after adjournment." },
-  { key: "newtrial", name: "Motion for New Trial", date: "THURSDAY · AUG 20, 2026 · 9:00 AM CT", utc: "20260820T140000Z", end: "20260820T150000Z", desc: "Motion for New Trial hearing. Judge and courtroom to be assigned. Collin County, TX. Verified status posts at freekarmelo.net/events after adjournment." },
-  { key: "update", name: "Post-Hearing Status Release", date: "THURSDAY · AUG 20, 2026 · POST-ADJOURNMENT", allDay: "20260820", desc: "Verified post-hearing status + flyer at freekarmelo.net/events" },
-  { key: "rally", name: "Worldwide Solidarity Rallies", date: "SATURDAY · AUG 29, 2026 · 3PM ET / 2 CT / 1 MT / 12 PT", utc: "20260829T190000Z", end: "20260829T203000Z", desc: "Synchronized worldwide rallies. Find or start a local action: freekarmelo.net/events" }
+  { key: "newtrial", name: "Motion for New Trial", date: "THURSDAY · AUG 20, 2026 · 9:00 AM CT", utc: "20260820T140000Z", end: "20260820T150000Z", desc: "Motion for New Trial heard Aug 20, 2026; denied Aug 22, 2026. The 35-year sentence stands; the appeal is live before the Fifth District Court of Appeals in Dallas." },
 ];
 
-const FK_SHARE_TEXT = "Free Karmelo. Free Them All. Black August 2026 — worldwide solidarity rallies Aug 29, 3 PM ET.";
+const FK_SHARE_TEXT = "Free Karmelo. Free Them All. The appeal is live.";
 const FK_URL = "https://freekarmelo.net/events";
 
 const FK_CAPTIONS = {
-  A: "Free Karmelo. Free Them All. Black August 2026. National solidarity rallies Aug 29 — 3 PM ET / 2 CT / 1 MT / 12 PT. Find one near you or start your own: freekarmelo.net/events #FreeKarmelo #BelieveKarmelo",
-  B: "We are organizing for Black August. Karmelo\u2019s post-trial hearings are on the August calendar, and Aug 29 is a synchronized worldwide day of action. Host a teach-in, vigil, or rally in your city — approved materials and the local-action form are at freekarmelo.net/events.",
-  C: "Post-trial hearings are on the August calendar. This campaign publishes verified information only — status, access, and next steps post at freekarmelo.net/events after legal and fact-check review. Nothing before it is confirmed."
+  A: "The August post-trial hearings are over. This campaign publishes verified information only — status and next steps post at freekarmelo.net/events after legal and fact-check review. Nothing before it is confirmed."
 };
 
 // ═══ Helpers ═══
@@ -654,7 +533,7 @@ function fkIcs(e) {
     const p = n => String(n).padStart(2,"0");
     lines.push("DTSTART;VALUE=DATE:"+d, "DTEND;VALUE=DATE:"+nd.getFullYear()+p(nd.getMonth()+1)+p(nd.getDate()));
   }
-  lines.push("SUMMARY:"+e.name+" \u2014 Free Karmelo | Black August", "DESCRIPTION:"+e.desc, "URL:"+FK_URL, "END:VEVENT", "END:VCALENDAR");
+  lines.push("SUMMARY:"+e.name+" \u2014 Free Karmelo", "DESCRIPTION:"+e.desc, "URL:"+FK_URL, "END:VEVENT", "END:VCALENDAR");
   const blob = new Blob([lines.join("\r\n")], { type: "text/calendar" });
   const a = document.createElement("a");
   a.href = URL.createObjectURL(blob); a.download = "freekarmelo-"+e.key+".ics";
@@ -674,40 +553,8 @@ function fkCopy(text, btn, doneLabel) {
   if (FK_CONFIG.hearingBanner === "watch") bw.style.display = "block";
   else if (FK_CONFIG.hearingBanner === "live") bl.style.display = "block";
 
-  // Last update
-  document.getElementById("fkLastUpdate").textContent = FK_CONFIG.lastUpdate;
 
-  // Next event + countdown
-  const now = Date.now();
-  const next = FK_EVENTS.find(e => fkStartMs(e) > now) || FK_EVENTS[FK_EVENTS.length-1];
-  document.getElementById("fkNextName").textContent = next.name;
-  document.getElementById("fkNextDate").textContent = next.date;
-  document.getElementById("fkIcsNext").addEventListener("click", () => fkIcs(next));
 
-  function tick() {
-    const t = Date.now();
-    let ms = Math.max(0, fkStartMs(next) - t);
-    document.getElementById("fkCdD").textContent = fkPad(Math.floor(ms/864e5));
-    document.getElementById("fkCdH").textContent = fkPad(Math.floor(ms/36e5)%24);
-    document.getElementById("fkCdM").textContent = fkPad(Math.floor(ms/6e4)%60);
-    document.getElementById("fkCdS").textContent = fkPad(Math.floor(ms/1e3)%60);
-  }
-  tick(); setInterval(tick, 1000);
-
-  // Rally local time
-  try {
-    const rl = new Intl.DateTimeFormat(undefined, { hour: "numeric", minute: "2-digit", timeZoneName: "short" }).format(new Date("2026-08-29T19:00:00Z")).toUpperCase();
-    document.getElementById("fkRallyLocal").textContent = "YOUR LOCAL TIME · " + rl;
-  } catch(e) {}
-
-  // Local actions
-  if (FK_CONFIG.localActionsLive && FK_CONFIG.verifiedCities.length) {
-    document.getElementById("fkActionsPending").style.display = "none";
-    document.getElementById("fkActionsLive").style.display = "block";
-    const chips = FK_CONFIG.verifiedCities.map(c => '<span style="font-family:\'IBM Plex Mono\',monospace;font-size:11px;letter-spacing:.12em;padding:9px 14px;border:1px solid rgba(167,139,250,.3);color:#C9B2FF">'+c+'</span>');
-    chips.push('<a href="#e5form" style="font-family:\'IBM Plex Mono\',monospace;font-size:11px;letter-spacing:.12em;padding:9px 14px;border:1px dashed rgba(217,179,108,.5);color:#E3C88F">+ YOUR CITY</a>');
-    document.getElementById("fkActionChips").innerHTML = chips.join("");
-  }
 
   // .ics buttons
   const byKey = {}; FK_EVENTS.forEach(e => byKey[e.key] = () => fkIcs(e));
@@ -724,7 +571,7 @@ function fkCopy(text, btn, doneLabel) {
     { label: "FACEBOOK", sub: "FEED + GROUPS", href: "https://www.facebook.com/sharer/sharer.php?u="+encodeURIComponent(FK_URL) },
     { label: "WHATSAPP", sub: "FAMILY + GROUP CHAT", href: "https://wa.me/?text="+encodeURIComponent(FK_SHARE_TEXT+" "+FK_URL) },
     { label: "TEXT MESSAGE", sub: "FIVE PEOPLE, RIGHT NOW", href: "sms:?&body="+encodeURIComponent(FK_SHARE_TEXT+" "+FK_URL) },
-    { label: "EMAIL", sub: "PARTNERS + LISTS", href: "mailto:?subject="+encodeURIComponent("Free Karmelo | Black August 2026")+"&body="+encodeURIComponent(FK_SHARE_TEXT+"\n\n"+FK_URL) },
+    { label: "EMAIL", sub: "PARTNERS + LISTS", href: "mailto:?subject="+encodeURIComponent("Free Karmelo — The appeal is live")+"&body="+encodeURIComponent(FK_SHARE_TEXT+"\n\n"+FK_URL) },
     { label: "REDDIT", sub: "COMMUNITY THREADS", href: "https://www.reddit.com/submit?url="+encodeURIComponent(FK_URL)+"&title="+encodeURIComponent(FK_SHARE_TEXT) },
     { label: "LINKEDIN", sub: "ORGS + FAITH GROUPS", href: "https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent(FK_URL) }
   ];
@@ -737,11 +584,11 @@ function fkCopy(text, btn, doneLabel) {
   if (navigator.share) {
     shareBtn.textContent = "SHARE SHEET";
     shareBtn.addEventListener("click", () => {
-      navigator.share({ title: "Free Karmelo · Free Them All · Black August 2026", text: "National solidarity rallies Aug 29 — 3 PM ET. Find one near you or start your own.", url: FK_URL }).catch(() => {});
+      navigator.share({ title: "Events — Free Karmelo · Free Them All", text: "The appeal is live.", url: FK_URL }).catch(() => {});
     });
   } else {
     shareBtn.textContent = "COPY POST + LINK";
-    shareBtn.addEventListener("click", () => fkCopy("National solidarity rallies Aug 29 — 3 PM ET. Find one near you or start your own. "+FK_URL, shareBtn, "COPIED \u2713"));
+    shareBtn.addEventListener("click", () => fkCopy("Free Karmelo. Free Them All. The appeal is live. "+FK_URL, shareBtn, "COPIED \u2713"));
   }
 
   // Copy link
