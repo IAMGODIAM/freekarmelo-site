@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Get Appeal Updates · Free Karmelo Anthony</title>
+<meta name="description" content="Email updates on Karmelo Anthony's appeal — court dates, case news, and ways to help. Free. No spam. Unsubscribe anytime.">
+<link rel="canonical" href="https://freekarmelo.net/join/">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-05PYDYP5S0"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-05PYDYP5S0');
+  gtag('config', 'G-2RV63G54ZE');
+</script>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+<style>
+  :root{--bg:#0E0913;--fg:#E9E2F2;--dim:#b9aec7;--gold:#D9B36C;--purple:#A78BFA;--card:#171022;--line:#2c2140;}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--fg);font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;min-height:100vh;display:grid;place-items:center;padding:24px;}
+  .card{max-width:560px;width:100%;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:40px 36px;text-align:center;}
+  .eyebrow{color:var(--gold);letter-spacing:.18em;text-transform:uppercase;font-size:12px;font-weight:700;}
+  h1{font-size:clamp(28px,5vw,40px);line-height:1.12;margin:14px 0 12px;}
+  h1 em{color:var(--gold);font-style:normal;}
+  p.sub{color:var(--dim);font-size:17px;line-height:1.55;margin:0 0 26px;}
+  p.sub strong{color:var(--fg);}
+  label.f-label{display:block;text-align:left;font-size:13px;font-weight:700;letter-spacing:.04em;margin-bottom:8px;}
+  input[type=email]{width:100%;background:#0E0913;border:1px solid var(--line);border-radius:10px;color:var(--fg);font-size:17px;padding:14px 16px;outline:none;}
+  input[type=email]:focus{border-color:var(--purple);}
+  .consent{display:flex;gap:10px;align-items:flex-start;text-align:left;margin:18px 0 4px;color:var(--dim);font-size:14px;line-height:1.45;cursor:pointer;}
+  .consent input{margin-top:2px;accent-color:var(--gold);width:16px;height:16px;flex:none;}
+  .cf-turnstile{margin:18px auto 4px;display:flex;justify-content:center;}
+  button.submit{width:100%;background:var(--gold);color:#140f08;border:0;border-radius:10px;font-size:17px;font-weight:800;padding:15px;margin-top:14px;cursor:pointer;}
+  button.submit:disabled{opacity:.6;cursor:wait;}
+  .fine{font-size:12px;color:var(--dim);opacity:.75;margin:14px 0 0;}
+  .form-error{display:none;background:#3a0d16;border:1px solid #7a2233;color:#ffb4c0;border-radius:10px;padding:12px 14px;font-size:14px;margin-bottom:16px;text-align:left;}
+  .success{display:none;}
+  .s-check{width:64px;height:64px;border-radius:50%;background:var(--gold);color:#140f08;font-size:32px;line-height:64px;margin:0 auto 18px;font-weight:800;}
+  .success h2{font-size:26px;margin:0 0 10px;}
+  .success p{color:var(--dim);font-size:16px;line-height:1.55;}
+  .back{display:block;margin-top:28px;color:var(--dim);font-size:13px;text-decoration:none;}
+  .back:hover{color:var(--fg);text-decoration:underline;}
+</style>
+</head>
+<body>
+  <main class="card">
+    <span class="eyebrow">Free Karmelo Anthony</span>
+    <h1>The appeal is live. <em>Get the updates.</em></h1>
+    <p class="sub">Karmelo Anthony was sentenced to 35 years. His motion for a new trial was denied on August 22, 2026, and a notice of appeal has been filed in Dallas. <strong>One email when the case moves — court dates, case news, and ways to help.</strong></p>
+
+    <div class="form-error" id="formError" role="alert"></div>
+
+    <form id="joinForm" novalidate>
+      <label class="f-label" for="email">Email address</label>
+      <input type="email" id="email" name="email" required placeholder="you@example.com" autocomplete="email">
+      <label class="consent">
+        <input type="checkbox" id="affirmed" name="affirmed" checked>
+        <span>Yes — email me appeal updates and ways to help Karmelo.</span>
+      </label>
+      <div aria-hidden="true" style="position:absolute;left:-9999px;top:-9999px;width:1px;height:1px;overflow:hidden;">
+        <label>Website <input type="text" id="website" name="website" tabindex="-1" autocomplete="off"></label>
+      </div>
+      <div class="cf-turnstile" data-sitekey="0x4AAAAAAEAo1uozlYeV9QpL" data-theme="dark"></div>
+      <button type="submit" class="submit" id="submitBtn">Get Appeal Updates →</button>
+      <p class="fine">Free. No spam. Your email is never shown or shared. Unsubscribe anytime.</p>
+    </form>
+
+    <div class="success" id="successState">
+      <div class="s-check">&#10003;</div>
+      <h2>You&rsquo;re in.</h2>
+      <p id="successMsg">Appeal updates will come to your inbox when the case moves. Thank you for standing with Karmelo.</p>
+    </div>
+
+    <a class="back" href="https://freekarmelo.net/">&larr; freekarmelo.net</a>
+  </main>
+
+<script>
+(function(){
+  var form=document.getElementById('joinForm'); if(!form) return;
+  var err=document.getElementById('formError');
+  form.addEventListener('submit', async function(e){
+    e.preventDefault();
+    var btn=document.getElementById('submitBtn'); var orig=btn.textContent;
+    err.style.display='none';
+    var emailEl=document.getElementById('email');
+    var email=(emailEl.value||'').trim();
+    if(!email || email.indexOf('@')<1){err.textContent='Please enter a valid email address.';err.style.display='block';return;}
+    if(!document.getElementById('affirmed').checked){err.textContent='Please confirm you would like email updates.';err.style.display='block';return;}
+    btn.disabled=true; btn.textContent='Joining…';
+    var tsTok=(document.querySelector(".cf-turnstile input[name=cf-turnstile-response]")||{}).value||"";
+    var data={
+      form_type:"updates",
+      email:email,
+      affirmed:true,
+      source:"freekarmelo_join",
+      website:(document.getElementById('website').value||'').trim(),
+      turnstile_token:tsTok
+    };
+    try{
+      var resp=await fetch("https://e5-fk-events.yisraelleemccartney.workers.dev/submit",{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)});
+      var j={}; try{ j=await resp.json(); }catch(_e){}
+      if(!resp.ok||j.error){throw new Error(j.error||'Something went wrong. Please try again.');}
+      form.style.display='none';
+      document.getElementById('successState').style.display='block';
+      try{
+        if(typeof gtag==='function'){
+          gtag('event','generate_lead',{form_type:'updates',lead_source:'freekarmelo_join',site:location.hostname,value:5.0,currency:'USD'});
+        }
+      }catch(_e){}
+      try{ if(typeof gtag==='function'){ gtag('event','conversion',{'send_to':'AW-16672489240/uh10CLmQ7_wcEJj-h44-','value':1.0,'currency':'USD'}); } }catch(_e){}
+    }catch(ex){
+      err.textContent=ex.message||'Network error. Please try again.'; err.style.display='block';
+      btn.disabled=false; btn.textContent=orig;
+    }
+  });
+})();
+</script>
+</body>
+</html>
