@@ -73,7 +73,7 @@ function stamp(rel, block) {
   console.log('stamped', rel);
 }
 
-// GitHub Pages serves a directory index at the slashed URL; canonicalise to it.
+// Cloudflare Pages serves a directory index at the slashed URL; canonicalise to it.
 const canon = E.url.replace(/\/?$/, '/');
 const pagePath = new URL(canon).pathname;
 stamp('events/political-education-party/index.html', head(canon));

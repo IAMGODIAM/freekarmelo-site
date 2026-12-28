@@ -21,7 +21,7 @@ BLOCK = ('\n<!-- org identity: required for Ad Grants website policy -->\n'
  '&middot; ' + EIN + '<br>\n'
  '  <a href="/about"' + A + '>About this site</a> &middot; '
  '<a href="/privacy"' + A + '>Privacy</a> &middot; '
- '<a href="https://e5enclave.com/contact/"' + A + '>Contact</a> &middot; '
+ '<a href="mailto:hello@freekarmelo.net"' + A + '>Contact</a> &middot; '
  '<a href="https://e5enclave.com/donate/"' + A + '>Donate</a>\n'
  '</div>\n</body>')
 

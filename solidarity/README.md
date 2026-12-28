@@ -249,7 +249,7 @@ kept only in that browser:
 Flow: a supporter picks "MY CITY ISN'T LISTED — I WANT TO START ONE" on the
 commit form → the request appears in §B of the console → fill name / region /
 slug / lat / lng in §C → PUBLISH. The console commits `solidarity.json`,
-GitHub Pages redeploys (~2 min), and the live page paints the new roster card
+Cloudflare Pages redeploys (~2 min), and the live page paints the new roster card
 AND pins the globe itself — `solidarity-globe.js` is never edited, because
 **the globe now follows the roster**: any city entry carrying `lat`/`lng`
 drives its own pin (FK54). §C also edits existing cities (lock a time, set a
